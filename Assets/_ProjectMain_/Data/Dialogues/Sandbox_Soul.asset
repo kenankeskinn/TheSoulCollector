@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e04a14e5064c9404b8f4a4f3e723a996, type: 3}
+  m_Name: Sandbox_Soul
+  m_EditorClassIdentifier: Assembly-CSharp::TheSoulCollector.Gameplay.DialogueData
+  lines:
+  - speaker: Ruh
+    text: "Sen de mi g\xF6r\xFCyorsun beni? Uzun zamand\u0131r kimse bakm\u0131yordu."
+  - speaker: Tahsildar
+    text: "Seni almaya geldim. Ama \xF6nce neden kald\u0131\u011F\u0131n\u0131 anlamam gerek."
+  - speaker: Ruh
+    text: "\u015Eu kap\u0131... Kapand\u0131\u011F\u0131ndan beri buraday\u0131m. Kimse a\xE7mad\u0131."
+  - speaker: Tahsildar
+    text: "O zaman birinin ellerini \xF6d\xFCn\xE7 alaca\u011F\u0131m."
+  autoAdvance: 0
+  autoAdvanceDelay: 2

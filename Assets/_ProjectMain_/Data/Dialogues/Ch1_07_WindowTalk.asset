@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e04a14e5064c9404b8f4a4f3e723a996, type: 3}
+  m_Name: Ch1_07_WindowTalk
+  m_EditorClassIdentifier: Assembly-CSharp::TheSoulCollector.Gameplay.DialogueData
+  lines:
+  - speaker: "Gen\xE7 Hizmet\xE7i"
+    text: Kim var orada?! ... Ah. Sensin.
+  - speaker: "Uykulu Muhaf\u0131z"
+    text: "Hey... \u0130\xE7eride iyi misin diye bakmak istedim. \xC7ok fazla \xE7al\u0131\u015F\u0131yorsun."
+  - speaker: "Gen\xE7 Hizmet\xE7i"
+    text: "Ah! S-sadece bunu sormak i\xE7in mi buraya kadar geldin? Ben... iyiyim, ger\xE7ekten! Kalbim yerinden \xE7\u0131kacak..."
+  - speaker: "\xD6l\xFCm\xFCn El\xE7isi"
+    text: "\u0130\u015Fte bu. Zihni tamamen savunmas\u0131z. Beden de\u011Fi\u015Ftirme vakti."
+  autoAdvance: 1
+  autoAdvanceDelay: 3.2

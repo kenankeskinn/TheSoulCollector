@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e04a14e5064c9404b8f4a4f3e723a996, type: 3}
+  m_Name: Sandbox_SafeOpened
+  m_EditorClassIdentifier: Assembly-CSharp::TheSoulCollector.Gameplay.DialogueData
+  lines:
+  - speaker: Tahsildar
+    text: "Kasa a\xE7\u0131ld\u0131. \u0130\xE7inde katlanm\u0131\u015F, sararm\u0131\u015F bir not var."
+  - speaker: Not
+    text: "\"Anahtar\u0131 de\u011Firmenin arkas\u0131ndaki ta\u015F\u0131n alt\u0131na saklad\u0131m.\""
+  autoAdvance: 0
+  autoAdvanceDelay: 2

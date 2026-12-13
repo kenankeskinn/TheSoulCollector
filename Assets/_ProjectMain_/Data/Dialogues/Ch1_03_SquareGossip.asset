@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e04a14e5064c9404b8f4a4f3e723a996, type: 3}
+  m_Name: Ch1_03_SquareGossip
+  m_EditorClassIdentifier: Assembly-CSharp::TheSoulCollector.Gameplay.DialogueData
+  lines:
+  - speaker: "Pazarc\u0131 Kad\u0131n"
+    text: "Dara\u011Fac\u0131nda zavall\u0131 adam\u0131n y\xFCz\xFCn\xFC g\xF6rd\xFCn m\xFC? Masum oldu\u011Funa yeminler edip duruyordu... Yine de herkes bu i\u015Fin art\u0131k kapand\u0131\u011F\u0131n\u0131 s\xF6yl\xFCyor."
+  - speaker: "Hanc\u0131"
+    text: "Kapand\u0131 m\u0131? O kadar emin olmazd\u0131m. Benim barda hep tak\u0131lan \u015Fu Sarho\u015F d\xFCn gece hi\xE7 susmad\u0131. Cinayet gecesi garip bir \u015Fey g\xF6rd\xFC\u011F\xFCn\xFC m\u0131r\u0131ldan\u0131p durdu."
+  - speaker: "Pazarc\u0131 Kad\u0131n"
+    text: "Yok art\u0131k! Ucuz biradan g\xF6zleri yar\u0131 k\xF6r olmu\u015F onun. S\xF6yledi\u011Fi tek bir kelimeyi kimse ciddiye alm\u0131yor."
+  - speaker: "Hanc\u0131"
+    text: "Belki... Her hal\xFCk\xE2rda muhtemelen \xE7oktan meyhanedeki taburesine ge\xE7mi\u015F, k\xF6r k\xFCt\xFCk sarho\u015F oluyordur."
+  - speaker: "\xD6l\xFCm\xFCn El\xE7isi"
+    text: "Cinayet gecesi bir \u015Fey g\xF6ren bir sarho\u015F... Ya\u015Fayanlar\u0131n g\xF6zleri g\xF6rmek istemediklerini ka\xE7\u0131r\u0131r, ama ben ka\xE7\u0131rmam. Meyhaneye gitmeliyim."
+  autoAdvance: 1
+  autoAdvanceDelay: 4

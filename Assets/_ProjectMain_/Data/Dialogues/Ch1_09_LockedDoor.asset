@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e04a14e5064c9404b8f4a4f3e723a996, type: 3}
+  m_Name: Ch1_09_LockedDoor
+  m_EditorClassIdentifier: Assembly-CSharp::TheSoulCollector.Gameplay.DialogueData
+  lines:
+  - speaker: "\xD6l\xFCm\xFCn El\xE7isi"
+    text: "Kilitli. \u0130\xE7eriden de sesler geliyor... Dinleyelim."
+  - speaker: "Soylu Kad\u0131n"
+    text: "H\xE2l\xE2 \u015Fu ticaret defterleriyle mi u\u011Fra\u015F\u0131yorsun? Ak\u015Fam yeme\u011Fi neredeyse haz\u0131r, rosto so\u011Fuyacak."
+  - speaker: "Zengin T\xFCccar"
+    text: "Bitirmek \xFCzereyim hayat\u0131m. Limandan ipek sevkiyat\u0131 sonunda geldi, rakamlar\u0131 tekrar kontrol etmem gerekti."
+  - speaker: "Soylu Kad\u0131n"
+    text: "Bu odada \xE7ok fazla vakit ge\xE7iriyorsun. En az\u0131ndan yar\u0131n hizmet\xE7iyi i\xE7eri al da raflar\u0131n tozunu als\u0131n."
+  - speaker: "Zengin T\xFCccar"
+    text: "Kimsenin k\xE2\u011F\u0131tlar\u0131m\u0131 kar\u0131\u015Ft\u0131rmas\u0131n\u0131 istemem. Her zamanki gibi kilitleyip anahtar\u0131 cebimde tutaca\u011F\u0131m. Ben bara gidiyorum, uyumadan \xF6nce bir \u015Feyler i\xE7ece\u011Fim, sen bensiz ye."
+  - speaker: "\xD6l\xFCm\xFCn El\xE7isi"
+    text: "Sadece g\xFCndelik konu\u015Fmalar... Yine de hizmet\xE7i bu konakta bir \u015Fey saklad\u0131ysa her odaya bakmam gerek."
+  autoAdvance: 0
+  autoAdvanceDelay: 4.2

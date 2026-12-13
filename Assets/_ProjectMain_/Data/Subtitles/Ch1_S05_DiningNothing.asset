@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d0afe0f49ecab04a882c528078dda84, type: 3}
+  m_Name: Ch1_S05_DiningNothing
+  m_EditorClassIdentifier: Assembly-CSharp::TheSoulCollector.Gameplay.SubtitleData
+  lines:
+  - speaker: "\xD6l\xFCm\xFCn El\xE7isi"
+    text: "Hi\xE7bir \u015Fey... Sadece tabaklar ve \u0131v\u0131r z\u0131v\u0131r. Bir \u015Fey sakl\u0131yorsa bu odada de\u011Fil. Kona\u011F\u0131n ba\u015Fka bir yerine bakmal\u0131y\u0131m."
+    duration: 6.5
+    voice: {fileID: 0}

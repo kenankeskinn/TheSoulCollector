@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e04a14e5064c9404b8f4a4f3e723a996, type: 3}
+  m_Name: Ch1_01_HadesCommand
+  m_EditorClassIdentifier: Assembly-CSharp::TheSoulCollector.Gameplay.DialogueData
+  lines:
+  - speaker: Hades
+    text: "Bir ruh daha yolunu kaybetti. \u0130dam edildi\u011Fi kasaba meydan\u0131nda, kendi kederine hapsolmu\u015F halde bekliyor."
+  - speaker: Hades
+    text: "O kasabaya git, iradesi zay\u0131f bir beden bul ve onu bana getir. \u0130\u015Fini bitirmeden d\xF6nme."
+  autoAdvance: 0
+  autoAdvanceDelay: 2

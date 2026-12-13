@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e04a14e5064c9404b8f4a4f3e723a996, type: 3}
+  m_Name: Ch1_10_SafeOpened
+  m_EditorClassIdentifier: Assembly-CSharp::TheSoulCollector.Gameplay.DialogueData
+  lines:
+  - speaker: "\xD6l\xFCm\xFCn El\xE7isi"
+    text: "Kanl\u0131 bir han\xE7er... ve sahte hesap defterleri."
+  - speaker: "\xD6l\xFCm\xFCn El\xE7isi"
+    text: "Demek kan\u0131t hep buradayd\u0131, T\xFCccar'\u0131n kendi kasas\u0131nda. Masum bir adam bunun i\xE7in as\u0131ld\u0131."
+  - speaker: "\xD6l\xFCm\xFCn El\xE7isi"
+    text: "Art\u0131k ad\u0131n\u0131 temize \xE7\u0131karabilirim."
+  autoAdvance: 0
+  autoAdvanceDelay: 2

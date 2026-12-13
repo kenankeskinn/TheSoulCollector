@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e04a14e5064c9404b8f4a4f3e723a996, type: 3}
+  m_Name: Ch1_04_TavernBanter
+  m_EditorClassIdentifier: Assembly-CSharp::TheSoulCollector.Gameplay.DialogueData
+  lines:
+  - speaker: "\xD6l\xFCm\xFCn El\xE7isi"
+    text: "\u0130\u015Fte orada... t\u0131pk\u0131 hanc\u0131n\u0131n dedi\u011Fi gibi. O taburede k\xF6r k\xFCt\xFCk sarho\u015F oluyor. Biraz daha yakla\u015Fal\u0131m."
+  - speaker: "Yan Kesici \xC7ocuk"
+    text: "H\xE2l\xE2 dertlerini ucuz birada bo\u011Fmaya m\u0131 \xE7al\u0131\u015F\u0131yorsun ihtiyar? Dikkat et, gece yar\u0131s\u0131 olmadan o tabureden d\xFC\u015Feceksin."
+  - speaker: "Sarho\u015F Adam"
+    text: "Hah! Kendi i\u015Fine bak seni k\xFC\xE7\xFCk fare. En az\u0131ndan ben g\xFCnahlar\u0131m konusunda d\xFCr\xFCst\xFCm... bu koku\u015Fmu\u015F kasaban\u0131n yar\u0131s\u0131n\u0131n aksine."
+  - speaker: "Yan Kesici \xC7ocuk"
+    text: "Tabii, tabii. B\xF6yle konu\u015Fmaya devam edersen sana ger\xE7ekten inanmaya ba\u015Flayaca\u011F\u0131m."
+  - speaker: "\xD6l\xFCm\xFCn El\xE7isi"
+    text: "Birbirleriyle samimiler... Sarho\u015F bir yabanc\u0131ya a\xE7\u0131lmaz. Ama bu \xE7ocu\u011Fun zihni tamamen savunmas\u0131z. Kontrol\xFC ele al\u0131rsam sarho\u015Fu konu\u015Fturabilirim."
+  autoAdvance: 1
+  autoAdvanceDelay: 3.8
