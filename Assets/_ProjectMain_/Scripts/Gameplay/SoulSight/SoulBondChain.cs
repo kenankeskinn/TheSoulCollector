@@ -24,6 +24,7 @@ namespace TheSoulCollector.Gameplay
         [Header("References")]
         [SerializeField] private Transform[] nodes;
         [SerializeField] private LineRenderer line;
+        [SerializeField] private GameObject[] nodeMarkers;
 
         private MaterialPropertyBlock block;
         private Vector3[] points;
@@ -49,6 +50,7 @@ namespace TheSoulCollector.Gameplay
             block = new MaterialPropertyBlock();
             AllocatePoints();
             line.enabled = false;
+            SetMarkers(false);
         }
 
         private void OnEnable()
@@ -62,6 +64,7 @@ namespace TheSoulCollector.Gameplay
             visible = false;
             animating = false;
             line.enabled = false;
+            SetMarkers(false);
         }
 
         private void Update()
@@ -96,6 +99,7 @@ namespace TheSoulCollector.Gameplay
                     line.enabled = false;
                     visible = false;
                     animating = false;
+                    SetMarkers(false);
                 }
 
                 return;
@@ -122,6 +126,7 @@ namespace TheSoulCollector.Gameplay
             line.enabled = true;
             visible = true;
             animating = true;
+            SetMarkers(true);
             Apply();
         }
 
@@ -143,6 +148,7 @@ namespace TheSoulCollector.Gameplay
             visible = false;
             animating = false;
             line.enabled = false;
+            SetMarkers(false);
         }
 
         public Vector3 GetTipPosition()
@@ -220,6 +226,16 @@ namespace TheSoulCollector.Gameplay
                 float t = j / (float)pointsPerLink;
                 float inverse = 1f - t;
                 points[index + j] = inverse * inverse * start + 2f * inverse * t * control + t * t * end;
+            }
+        }
+
+        private void SetMarkers(bool value)
+        {
+            int last = EndNode;
+
+            for (int i = 0; i < nodeMarkers.Length; i++)
+            {
+                nodeMarkers[i].SetActive(value && i >= startNode && i <= last);
             }
         }
 

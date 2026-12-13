@@ -87,6 +87,12 @@ namespace TheSoulCollector.Gameplay
         public void SetPossessed(bool value)
         {
             routine.SetPaused(value);
+
+            if (value)
+            {
+                SnapToGround();
+            }
+
             controller.enableOverlapRecovery = !value;
 
             for (int i = 0; i < Active.Count; i++)
@@ -96,6 +102,24 @@ namespace TheSoulCollector.Gameplay
                     Physics.IgnoreCollision(controller, Active[i].controller, value);
                 }
             }
+        }
+
+        private void SnapToGround()
+        {
+            Vector3 position = transform.position;
+            float centerHeight = controller.center.y;
+            Vector3 origin = position + Vector3.up * centerHeight;
+
+            if (!Physics.Raycast(origin, Vector3.down, out RaycastHit hit, centerHeight + 0.5f, Physics.DefaultRaycastLayers, QueryTriggerInteraction.Ignore))
+            {
+                return;
+            }
+
+            float bottomOffset = centerHeight - controller.height * 0.5f;
+            position.y = hit.point.y - bottomOffset + controller.skinWidth;
+            controller.enabled = false;
+            transform.position = position;
+            controller.enabled = true;
         }
 
         public void SetWillpower(int value)

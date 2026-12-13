@@ -1,6 +1,7 @@
 using System;
 using TheSoulCollector.UI;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace TheSoulCollector.Gameplay
 {
@@ -25,6 +26,8 @@ namespace TheSoulCollector.Gameplay
         [SerializeField] private float fadeDelay = 2f;
         [SerializeField] private float fadeDuration = 2.5f;
         [SerializeField] private float dialogueDelay = 0.8f;
+        [SerializeField] private float menuDelay = 2f;
+        [SerializeField] private string mainMenuScene = "MainMenu";
 
         [Header("Gathering")]
         [SerializeField] private Gatherer[] gatherers;
@@ -53,6 +56,25 @@ namespace TheSoulCollector.Gameplay
         private int[] pathIndex;
         private Vector3 soulStart;
         private Vector3 soulScale;
+
+        private void OnEnable()
+        {
+            dialogueRunner.Finished += OnDialogueFinished;
+        }
+
+        private void OnDisable()
+        {
+            dialogueRunner.Finished -= OnDialogueFinished;
+        }
+
+        private void OnDialogueFinished(DialogueData dialogue)
+        {
+            if (phase == 4 && dialogue == endDialogue)
+            {
+                phase = 5;
+                timer = 0f;
+            }
+        }
 
         public void Begin()
         {
@@ -88,6 +110,11 @@ namespace TheSoulCollector.Gameplay
             else if (phase == 3)
             {
                 FreeSoul();
+            }
+            else if (phase == 5 && timer >= menuDelay)
+            {
+                phase = 6;
+                SceneManager.LoadScene(mainMenuScene);
             }
         }
 

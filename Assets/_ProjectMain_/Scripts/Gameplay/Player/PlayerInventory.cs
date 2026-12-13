@@ -89,7 +89,7 @@ namespace TheSoulCollector.Gameplay
             body = null;
         }
 
-        private void Drop()
+        public void Drop()
         {
             if (item == null)
             {

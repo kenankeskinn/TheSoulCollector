@@ -211,6 +211,10 @@ namespace TheSoulCollector.Gameplay
             {
                 Target.Interact(this);
             }
+            else if (playerPuppet.Current != null)
+            {
+                inventory.Drop();
+            }
         }
 
         public void ShowInspect(string text)
