@@ -55,3 +55,8 @@ crashlytics-build.properties
 *.blend2
 .DS_Store
 Thumbs.db
+
+/Assets/info.md
+/Assets/info.md.meta
+/Assets/scenario.md
+/Assets/scenario.md.meta
